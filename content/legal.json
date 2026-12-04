@@ -1,0 +1,190 @@
+{
+  "privacy-policy": {
+    "title": "Privacy Policy",
+    "updated": "Last Updated: 24/11/2026",
+    "blocks": [
+      {
+        "type": "html",
+        "html": "<p>At <strong>Alhuda Tutors</strong>, we value your privacy and are committed to protecting the personal information of our students, parents, and visitors. This Privacy Policy outlines how we collect, use, store, and safeguard your data when you use our website, services, or interact with our team.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "1. Information We Collect"
+      },
+      {
+        "type": "html",
+        "html": "<p>We may collect the following types of information:</p><ul><li><p><strong>Personal Information:</strong> Name, email address, phone number, country, and other details you provide when registering, booking a course, or contacting us.</p></li><li><p><strong>Account Information:</strong> Login credentials and account details for students enrolled in courses.</p></li><li><p><strong>Payment Information:</strong> Details necessary to process payments for courses or services. We do not store credit card information directly; payments are handled securely through trusted third-party payment gateways.</p></li><li><p><strong>Usage Data:</strong> Information about how you access and interact with our website, including pages visited, time spent, and clicks.</p></li><li><p><strong>Device Information:</strong> IP address, browser type, operating system, and other technical details.</p></li><li><p><strong>Cookies and Tracking:</strong> Data collected through cookies, analytics tools, or similar technologies to enhance user experience.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "2. How We Use Your Information"
+      },
+      {
+        "type": "html",
+        "html": "<p>We use your data to:</p><ul><li><p>Provide, manage, and improve our online Quran courses and services.</p></li><li><p>Communicate with you regarding your account, courses, and inquiries.</p></li><li><p>Process payments securely and provide billing information.</p></li><li><p>Personalize your learning experience based on preferences and progress.</p></li><li><p>Analyze website traffic and user behavior to improve usability and performance.</p></li><li><p>Comply with legal obligations and protect our rights.</p></li><li><p>Send marketing emails, newsletters, or updates if you have opted in.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "3. Sharing Your Information"
+      },
+      {
+        "type": "html",
+        "html": "<p>We respect your privacy and do not sell your personal data. We may share information in limited circumstances:</p><ul><li><p><strong>With Service Providers:</strong> Trusted third-party service providers who assist in course delivery, payment processing, email communication, or website analytics.</p></li><li><p><strong>Legal Requirements:</strong> When required by law, to protect our rights, or to respond to lawful requests by public authorities.</p></li><li><p><strong>Business Transfers:</strong> In case of mergers, acquisitions, or sale of assets, your data may be transferred as part of the business.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "4. Cookies and Tracking Technologies"
+      },
+      {
+        "type": "html",
+        "html": "<p>Our website uses cookies and similar technologies to:</p><ul><li><p>Enhance your browsing experience.</p></li><li><p>Remember your preferences and login information.</p></li><li><p>Analyze traffic and usage patterns to improve our services.</p></li></ul><p>You can disable cookies through your browser settings, but this may affect certain functionalities of the website.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "5. Data Security"
+      },
+      {
+        "type": "html",
+        "html": "<p>We implement appropriate technical and organizational measures to protect your personal information against unauthorized access, loss, misuse, or alteration. This includes:</p><ul><li><p>Secure servers and encrypted data transmission.</p></li><li><p>Restricted access to authorized personnel only.</p></li><li><p>Regular security audits and updates.</p></li></ul><p>While we take all reasonable precautions, no online transmission or storage system is completely secure, and we cannot guarantee absolute security.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "6. Your Rights"
+      },
+      {
+        "type": "html",
+        "html": "<p>Depending on your location, you may have the right to:</p><ul><li><p>Access the personal information we hold about you.</p></li><li><p>Request correction of inaccurate or incomplete information.</p></li><li><p>Request deletion of your personal data.</p></li><li><p>Opt-out of marketing communications at any time.</p></li><li><p>Restrict or object to certain data processing activities.</p></li></ul><p>To exercise your rights, please contact us at <strong>hello@alhudatutors.com.</strong>&nbsp;We will respond within a reasonable timeframe.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "7. Children’s Privacy"
+      },
+      {
+        "type": "html",
+        "html": "<p>Our services are intended for learners of all ages, including children. For minors under 18, parental or guardian consent is required. We do not knowingly collect personal information from children without consent. If we become aware of unauthorized data collection from a minor, we take immediate steps to delete it.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "8. Third-Party Links"
+      },
+      {
+        "type": "html",
+        "html": "<p>Our website may contain links to third-party websites. We are not responsible for the privacy practices of these external sites. We encourage users to read their privacy policies before providing any personal information.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "9. Changes to This Privacy Policy"
+      },
+      {
+        "type": "html",
+        "html": "<p>We may update this Privacy Policy from time to time to reflect changes in our practices, services, or legal requirements. We will post the updated version on this page and indicate the <strong>effective date</strong>. Continued use of our services after changes constitutes acceptance of the revised policy.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "10. Contact Us"
+      },
+      {
+        "type": "html",
+        "html": "<p>If you have questions, concerns, or requests regarding this Privacy Policy or your personal information, please contact us:</p><p><strong>Alhuda Tutors<br></strong>Email: hello@alhudatutors.com<br>Phone: +92 300 789 9688<br>Adress: Bahawalpur, PK</p>"
+      }
+    ]
+  },
+  "terms-and-conditions": {
+    "title": "Terms and Conditions",
+    "updated": "Last Updated: 24/11/2026",
+    "blocks": [
+      {
+        "type": "html",
+        "html": "<p>Welcome to <strong>Alhuda Tutors</strong>. By accessing or using our website and services, you agree to comply with the following terms and conditions. Please read them carefully.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "1. Acceptance of Terms"
+      },
+      {
+        "type": "html",
+        "html": "<p>By enrolling in our courses, booking consultations, or using our website, you agree to these Terms and Conditions. If you do not agree, you must not use our services.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "2. Eligibility"
+      },
+      {
+        "type": "html",
+        "html": "<p>Our services are available to students of all ages. For learners under 18, parental or guardian consent is required to register or participate in courses.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "3. Course Access and Usage"
+      },
+      {
+        "type": "html",
+        "html": "<ul><li><p>Courses are delivered online through one-on-one sessions as described on the website.</p></li><li><p>Students are responsible for providing accurate information during registration and ensuring they have the necessary devices and internet connectivity.</p></li><li><p>Alhuda Tutors reserves the right to refuse or discontinue access to any student in case of misuse or violation of these terms.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "4. Student Responsibilities"
+      },
+      {
+        "type": "html",
+        "html": "<p>Students and parents are expected to:</p><ul><li><p>Attend scheduled classes on time.</p></li><li><p>Follow tutor instructions and complete assigned lessons or practice exercises.</p></li><li><p>Maintain respectful communication and behavior towards tutors and staff.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "5. Intellectual Property"
+      },
+      {
+        "type": "html",
+        "html": "<ul><li><p>All course content, materials, worksheets, and resources provided by Alhuda Tutors are the intellectual property of the company.</p></li><li><p>Students may use these materials for personal learning only and may not reproduce, distribute, or share them without explicit written permission.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "6. Privacy and Data Protection"
+      },
+      {
+        "type": "html",
+        "html": "<ul><li><p>Personal information collected during registration and course participation is handled according to our <a href=\"/privacy-policy/\">Privacy Policy.</a></p></li><li><p>By using our services, you consent to the collection, storage, and use of your data as described in the <a href=\"/privacy-policy/\">Privacy Policy.</a></p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "7. Limitation of Liability"
+      },
+      {
+        "type": "html",
+        "html": "<ul><li><p>Alhuda Tutors strives to provide high-quality Quran education, but we do not guarantee specific results, memorization speed, or recitation accuracy.</p></li><li><p>We are not responsible for indirect, incidental, or consequential damages arising from use of our services. Students are responsible for their own learning outcomes.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "8. Code of Conduct"
+      },
+      {
+        "type": "html",
+        "html": "<ul><li><p>Students and parents must treat tutors and staff with respect and professionalism.</p></li><li><p>Harassment, abusive behavior, or disruptive conduct may result in termination of access to courses or services.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "9. Changes to Terms"
+      },
+      {
+        "type": "html",
+        "html": "<ul><li><p>Alhuda Tutors may update these Terms and Conditions at any time.</p></li><li><p>Changes will be posted on this page with an updated effective date. Continued use of our services constitutes acceptance of the revised terms.</p></li></ul>"
+      },
+      {
+        "type": "heading",
+        "text": "10. Governing Law"
+      },
+      {
+        "type": "html",
+        "html": "<p>These Terms and Conditions are governed by the laws of Pakistan. Any disputes will be subject to the exclusive jurisdiction of the courts in Pakistan.</p>"
+      },
+      {
+        "type": "heading",
+        "text": "11. Contact Us"
+      },
+      {
+        "type": "html",
+        "html": "<p>For questions or clarifications regarding these Terms and Conditions:</p><p><strong>Alhuda Tutors<br></strong>Email: hello@alhudatutors.com<br>Phone: +92 300 789 9688<br>Adress: Bahawalpur, PK</p>"
+      }
+    ]
+  }
+}
