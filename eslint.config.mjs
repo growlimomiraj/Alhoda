@@ -12,6 +12,9 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Mirrored WordPress front end (third-party minified code) and the generated 404 page.
+    "public/**",
+    "lib/not-found-html.ts",
   ]),
 ]);
 

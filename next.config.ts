@@ -1,26 +1,16 @@
+import { readFileSync } from "node:fs";
 import type { NextConfig } from "next";
 
+// Page URLs written by scripts/mirror.mjs, e.g. ["/", "/about-us/", ...].
+const routes: string[] = JSON.parse(readFileSync(new URL("./mirror-routes.json", import.meta.url), "utf8"));
+
+// The site is a mirror of the original WordPress front end (see scripts/mirror.mjs): every page is a
+// static HTML file in public/<path>/index.html, served at its original URL by the rewrites below.
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
-  // Keep the same URL style as the original WordPress site (e.g. /about-us/).
+  // Same URL style as WordPress (/about-us/); /about-us redirects to /about-us/.
   trailingSlash: true,
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
-  async redirects() {
-    return [
-      // The "Nazra vs. Tajweed" post had a leftover WordPress slug.
-      { source: "/quran-learning-guides/the-blood-sample-3/", destination: "/quran-learning-guides/nazra-vs-tajweed/", permanent: true },
-      // WordPress category/feed URLs that may be indexed by search engines.
-      { source: "/category/:path*", destination: "/blog/", permanent: true },
-      { source: "/feed/", destination: "/blog/", permanent: false },
-    ];
+  async rewrites() {
+    return routes.map((route) => ({ source: route, destination: `${route}index.html` }));
   },
 };
 
